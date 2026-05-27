@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Vouchy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #ffffff;
+      padding: 0 20px;
+    }
+    .container { max-width: 720px; margin: 0 auto; padding: 48px 0 80px; }
+    .logo { font-size: 28px; font-weight: 800; color: #6C63FF; margin-bottom: 8px; }
+    .doc-title { font-size: 22px; font-weight: 700; color: #1a1a1a; margin-bottom: 4px; }
+    .effective { font-size: 14px; color: #888; margin-bottom: 40px; }
+    h2 { font-size: 17px; font-weight: 700; color: #1a1a1a; margin-top: 36px; margin-bottom: 10px; }
+    p { margin-bottom: 14px; color: #333; }
+    ul { padding-left: 20px; margin-bottom: 14px; }
+    li { margin-bottom: 6px; color: #333; }
+    .highlight {
+      background: #f5f3ff;
+      border-left: 4px solid #6C63FF;
+      padding: 14px 18px;
+      border-radius: 4px;
+      margin: 20px 0;
+    }
+    .highlight p { margin-bottom: 0; color: #444; font-size: 15px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0 20px; font-size: 14px; }
+    th { background: #f5f3ff; text-align: left; padding: 10px 12px; font-weight: 600; border: 1px solid #e0daf9; }
+    td { padding: 10px 12px; border: 1px solid #e8e8e8; vertical-align: top; }
+    tr:nth-child(even) td { background: #fafafa; }
+    a { color: #6C63FF; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #eee; font-size: 13px; color: #999; text-align: center; }
+    .nav { margin-bottom: 32px; font-size: 14px; }
+    .nav a { color: #6C63FF; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="nav"><a href="index.html">← Back to Legal</a></div>
+
+  <div class="logo">Vouchy</div>
+  <div class="doc-title">Privacy Policy</div>
+  <div class="effective">Effective date: May 27, 2026 &nbsp;·&nbsp; Last updated: May 27, 2026</div>
+
+  <div class="highlight">
+    <p><strong>Short version:</strong> Vouchy stores your bill data locally on your device. Free users' receipt photos never leave their phone. Pro users' receipt photos are sent to a third-party AI service for text extraction and are deleted immediately after processing. We do not sell or share your data.</p>
+  </div>
+
+  <h2>1. Who We Are</h2>
+  <p>Vouchy is a bill-scanning and expense-splitting application developed by <strong>GD Studios</strong> ("we", "us", or "our"). You can contact us at <a href="mailto:gabriel@hexarc.ro">gabriel@hexarc.ro</a>.</p>
+
+  <h2>2. What Data We Collect</h2>
+  <table>
+    <tr>
+      <th>Data</th>
+      <th>Why</th>
+      <th>Where it's stored</th>
+    </tr>
+    <tr>
+      <td>Google account name, email address, and profile photo</td>
+      <td>Sign-in and to display your profile inside the app</td>
+      <td>Locally on your device only</td>
+    </tr>
+    <tr>
+      <td>Receipt photos you take or upload</td>
+      <td>OCR text extraction to parse bill items</td>
+      <td>Free tier: on-device only. Pro tier: temporarily sent to AI provider (see Section 4), then deleted from our side immediately</td>
+    </tr>
+    <tr>
+      <td>Bill data (items, amounts, splits, categories, dates)</td>
+      <td>Core app functionality</td>
+      <td>Locally on your device only</td>
+    </tr>
+  </table>
+
+  <p>We do <strong>not</strong> collect analytics, crash reports, advertising identifiers, location data, contacts, or any other information beyond what is listed above.</p>
+
+  <h2>3. Free Tier — Fully On-Device Processing</h2>
+  <p>If you use Vouchy without a Pro subscription, all receipt scanning is performed entirely on your device using Google ML Kit, a local on-device machine-learning library. Your receipt photos are <strong>never transmitted to any external server</strong>. Processing happens locally and the image is stored only in your app's private storage.</p>
+
+  <h2>4. Pro Tier — Cloud OCR Processing</h2>
+  <p>Vouchy Pro uses a cloud-based AI service to achieve higher accuracy on complex, multilingual, or low-quality receipts. When you scan a receipt as a Pro user:</p>
+  <ul>
+    <li>Your receipt photo is sent over an encrypted HTTPS connection to our AI processing provider.</li>
+    <li>The provider extracts the text and returns it to the app.</li>
+    <li>The photo is <strong>not stored</strong> by the provider beyond the duration of the API call.</li>
+    <li>The photo is <strong>not used</strong> to train any AI model.</li>
+    <li>No account information or personally identifying data is transmitted alongside the image — the provider cannot link the image to you.</li>
+  </ul>
+  <p>Our current AI sub-processor is <strong>Anthropic, PBC</strong> (Claude API). Anthropic is SOC 2 Type II certified and complies with GDPR as a data processor. Their privacy policy is available at <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a>.</p>
+  <p>You will be shown a clear notice and asked to acknowledge this processing the first time you use cloud scanning as a Pro user.</p>
+
+  <h2>5. Legal Basis for Processing (GDPR)</h2>
+  <p>If you are located in the European Economic Area (EEA), our legal basis for processing your personal data is:</p>
+  <ul>
+    <li><strong>Contract performance</strong> (Article 6(1)(b) GDPR): processing your Google account information is necessary to provide the sign-in functionality you requested.</li>
+    <li><strong>Legitimate interests</strong> (Article 6(1)(f) GDPR): processing receipt images is necessary to deliver the core bill-scanning service. Pro users are informed of and acknowledge cloud processing before it occurs.</li>
+  </ul>
+
+  <h2>6. Data Retention</h2>
+  <p>Bill data and account information are stored locally on your device for as long as you use the app. Uninstalling the app removes all locally stored data. Receipt photos processed via the Pro cloud OCR are not retained by Anthropic beyond the processing request. We do not maintain any server-side database of your data.</p>
+
+  <h2>7. Your Rights (GDPR)</h2>
+  <p>If you are in the EEA, you have the right to:</p>
+  <ul>
+    <li><strong>Access</strong> the personal data we hold about you.</li>
+    <li><strong>Rectification</strong> of inaccurate data.</li>
+    <li><strong>Erasure</strong> ("right to be forgotten") — since all data is local, uninstalling the app achieves this. Contact us if you need assistance.</li>
+    <li><strong>Portability</strong> — your bill data is stored in the app and can be exported.</li>
+    <li><strong>Objection</strong> to processing — you can continue to use Vouchy on the free tier, which involves no cloud processing.</li>
+    <li><strong>Lodge a complaint</strong> with your local data protection authority.</li>
+  </ul>
+  <p>To exercise any of these rights, contact us at <a href="mailto:gabriel@hexarc.ro">gabriel@hexarc.ro</a>.</p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>Vouchy is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us and we will take steps to delete it.</p>
+
+  <h2>9. Data Security</h2>
+  <p>All data transmitted to external services (Pro cloud OCR) is encrypted in transit using TLS. Local data is stored in your device's application storage and is protected by Android's standard security sandbox. We do not operate any servers that store your personal data.</p>
+
+  <h2>10. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. We will update the "Last updated" date at the top of this page. For significant changes, we will notify you within the app. Continued use of Vouchy after changes are posted constitutes your acceptance of the updated policy.</p>
+
+  <h2>11. Contact</h2>
+  <p>If you have questions or concerns about this Privacy Policy, please contact us at <a href="mailto:gabriel@hexarc.ro">gabriel@hexarc.ro</a>.</p>
+
+  <div class="footer">
+    Vouchy &nbsp;·&nbsp; GD Studios &nbsp;·&nbsp; <a href="terms.html">Terms of Service</a>
+  </div>
+
+</div>
+</body>
+</html>
